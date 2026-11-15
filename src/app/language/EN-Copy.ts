@@ -12,7 +12,7 @@ export const en: Translation = {
     { label: "FAQ", id: "faq" }, //✅
   ],
 SCHEDULE: [
-  { time: "2:30 PM", event: "Accomodation Check-In", detail: "Onsite accommodation opens. If you have booked accomodation at the venue please check-in, drop off your bags and remain warm before the ceremony." }, //✅
+  { time: "2:30 PM", event: "Accommodation Check-In", detail: "Onsite accommodation opens. If you have booked accommodation at the venue please check-in, drop off your bags and remain warm before the ceremony." }, //✅
   // { time: "3:00 PM", event: "Arrival & Take Your Seats", detail: "Please make your way to the ceremony area to find a seat." }, //✅
   { time: "3:30 PM", event: "The Ceremony", detail: "The Ceremony will be held in the Vineyard Chapel and begin at 3:30pm sharp (where doors will be closed). Please aim to arrive by 3:00 PM to ensure you have time to settle in." }, //✅
   { time: "4:00 PM", event: "Group Photos", detail: "Gather immediately following the ceremony for group portraits." },//✅
@@ -22,14 +22,14 @@ SCHEDULE: [
 ],
 
   FAQS: [
-    { question: "When do I need to RSVP by?", answer: "Please RSVP no later than RSVP_CUTOFF_DISPLAY_EN (two months before the wedding). This helps us finalise catering, seating, etc." }, //✅
+    { question: "When do I need to RSVP by?", answer: "Please RSVP no later than RSVP_CUTOFF_DISPLAY (two months before the wedding). This helps us finalise catering, seating, etc." }, //✅
     { question: "I have dietary requirements — what should I do?", answer: "Please note your dietary requirements when you RSVP. The venue can accommodate most needs with advance notice and we want every guest to feel well cared for!" }, //✅
     { question: "Can I bring a plus one?", answer: "Please note that only guests named on the invitation may attend. If you would like to bring a plus one, please reach out to either of us and we will do our best to get them added." }, //✅
     { question: "What is the dress code?", answer: "Semi-Formal attire. This includes a suit (tie optional) or cocktail attire. It's winter here, so please dress warmly! Please avoid wearing white, ivory or red out of respect for the bride." }, //✅
     { question: "What if the weather is bad?", answer: "Our ceremony and reception are both planned indoors with heaters. The celebration will proceed beautifully regardless of weather." }, //✅
     { question: "What time should I arrive?", answer: "Guests are warmly invited to arrive from 2:30 PM. The ceremony begins promptly at 3:30 PM. We recommend arriving by 3:00 PM to settle in and find your seat." }, //✅
     { question: "Is there parking at the venue?", answer: "Immerse has on-site parking available. Please refer to the map for further guidance." }, //✅
-    { question: "Can I take photos during the ceremony?", answer: "During the ceremony, we request that you not to take photos or videos. Our photographer and videographer will capture every moment. Photos are absolutely welcome at the reception!" }, //✅
+    { question: "Can I take photos during the ceremony?", answer: "During the ceremony, we request that you do not take photos or videos. Our photographer and videographer will capture every moment. Photos are absolutely welcome at the reception!" }, //✅
   ],  
   NAV: {
     SWITCH_LANGUAGE: "切换语言", //✅
@@ -48,22 +48,22 @@ SCHEDULE: [
       VENUE_DESCRIPTION: "Immerse in the Yarra Valley is a stunning estate offering sweeping vineyard panoramas, lush gardens and elegant winter-ready spaces. It will be the perfect location for our celebration.", //✅
       VENUE_LOCATION: [
       "The venue is located at ", 
-      " , approximately one hour from Melbourne CBD."
+      ", approximately one hour from Melbourne CBD."
     ], //✅
-      ACCOMODATION_TRAVEL_HEADING: "Accomodation Options", //✅
-      ACCOMODATION_TRAVEL_DETAILS: [
-        "Onsite accomodation is available at the venue. Please note that ",
+      ACCOMMODATION_TRAVEL_HEADING: "Accommodation Options", //✅
+      ACCOMMODATION_TRAVEL_DETAILS: [
+        "Onsite accommodation is available at the venue. Please note that ",
         "these rooms are limited", //This will be colored in the main page
         ", so if you would like to stay onsite, we recommend booking early. ",
         "Please reach out to us separately if you are looking to book at the venue", //This will be colored in the main page
         " and we will provide you with more details. Prices and room sizes available below.",
       ], //✅
-      ACCOMODATION_TRAVEL_DETAILS_DEPARTURE_HEADING: "Queen Suite", //✅
-      ACCOMODATION_TRAVEL_DETAILS_DEPARTURE_DETAILS: "$275 per night, sleeps 2 adults", //✅
-      ACCOMODATION_TRAVEL_DETAILS_RETURN_HEADING: "King Suite", //✅
-      ACCOMODATION_TRAVEL_DETAILS_RETURN_DETAILS: "$325 per night, sleeps 2 adults (Option for 2 single beds for extra $30)", //✅
+      ACCOMMODATION_TRAVEL_DETAILS_DEPARTURE_HEADING: "Queen Suite", //✅
+      ACCOMMODATION_TRAVEL_DETAILS_DEPARTURE_DETAILS: "$275 per night, sleeps 2 adults", //✅
+      ACCOMMODATION_TRAVEL_DETAILS_RETURN_HEADING: "King Suite", //✅
+      ACCOMMODATION_TRAVEL_DETAILS_RETURN_DETAILS: "$325 per night, sleeps 2 adults (Option for 2 single beds for extra $30)", //✅
       GIFTS_REGISTRY: "Gifts & Registry", //✅
-      GIFTS_REGISTRY_DECLINED: ["Please treat yourself instead and just bring your company! ", "We have a strict no gifts or red packets policy. ", "Your presence, laughter, and shared joy is all it will take to make our day perfect."], //✅
+      GIFTS_REGISTRY_DECLINED: ["We’d love for you to treat yourself instead. ", "We have a strict no gifts or red packets policy. ", "Your presence, laughter, and shared joy is all it will take to make our day perfect."], //✅
       FREQUENTLY_ASKED_QUESTIONS: "Frequently Asked Questions", //✅
       STILL_HAVE_QUESTIONS: "Still have a question?", //✅
       GET_IN_TOUCH: "Please call or message us", //✅
@@ -111,8 +111,8 @@ SCHEDULE: [
     },
     SYSTEM: {
       LOADING: "Loading…", //✅
-      ERROR_GENERIC: "Something went wrong. Please try again.", //✅
-      ERROR_SAVE: "Something went wrong saving your RSVP. Please try again.", //✅
+      ERROR_GENERIC: "Something went wrong. Please try again. If you are still having trouble, get in touch with us directly.", //✅
+      ERROR_SAVE: "Something went wrong saving your RSVP. Please try again. If you are still having trouble, get in touch with us directly.", //✅
     },
   },
   DATES: {

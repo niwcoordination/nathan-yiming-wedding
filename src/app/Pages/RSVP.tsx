@@ -197,7 +197,7 @@ export default function RSVP() {
                   <p className="text-sm mb-3" style={{ color: C.GREY, fontFamily: C.FONT_BLOCK(), fontSize: "1rem", lineHeight: 1.7 }}>
                     {selectedLanguage.RSVP.SEARCH.CANT_FIND}
                   </p>
-                  <p className="inline-flex items-center gap-2 text-xs tracking-[0.22em] uppercase pb-px border-b" style={{fontSize: "0.8rem", fontFamily: C.FONT_BLOCK(), color: C.DARK_GOLD, borderColor: C.GOLD }}>
+                  <p className="inline-flex items-center gap-2 text-xs tracking-[0.22em] uppercase pb-px" style={{fontSize: "0.8rem", fontFamily: C.FONT_BLOCK(), color: C.DARK_GOLD, borderColor: C.GOLD }}>
                     {selectedLanguage.MAIN.TEXT.GET_IN_TOUCH}
                   </p>
                 </div>
@@ -310,8 +310,7 @@ export default function RSVP() {
                 {/* Edit / past-cutoff */}
                 {isPastCutoff ? (
                   <div className="px-4 py-4 text-xs leading-relaxed text-center" style={{ color: C.DARK_GOLD, background: `${C.GOLD_LIGHT_BACKGROUND}`, border: `1px solid ${C.GOLD_BORDERS}`, borderRadius: "2px", fontFamily: C.FONT_BLOCK(), letterSpacing: "0.07em" }}>
-                    {selectedLanguage.RSVP.FORM.PAST_CUTOFF_FORM(selectedLanguage.DATES.CUTOFF_RSVP_DATE)}
-                    <span className="underline" style={{ color: C.DARK_GOLD }}>{selectedLanguage.RSVP.FORM.PAST_CUTOFF_LINK}</span>.
+                    {selectedLanguage.RSVP.FORM.PAST_CUTOFF_FORM(selectedLanguage.DATES.CUTOFF_RSVP_DATE)}{selectedLanguage.RSVP.FORM.PAST_CUTOFF_LINK}
                   </div>
                 ) : (
 

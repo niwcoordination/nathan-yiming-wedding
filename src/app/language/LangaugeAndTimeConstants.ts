@@ -26,3 +26,7 @@ const date_rsvp_deadline_months_prior = 2 //✅
 })();
 
 export const VENUE_ADDRESS= "1548 Melba Hwy, Dixons Creek VIC 3775, Australia"; //✅
+
+export const CHINESE_THREE = "三" //✅
+export const CHINESE_FOUR = "四" //✅
+export const CHINESE_FIVE = "五" //✅

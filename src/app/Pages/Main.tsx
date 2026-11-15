@@ -146,7 +146,7 @@ export default function Main() {
  
   const FAQS = getFAQsWithInterpolation(selectedLanguage.FAQS, {
     'VENUE_NAME': selectedLanguage.LOCATION.VENUE_NAME,
-    'RSVP_CUTOFF_DISPLAY_EN': selectedLanguage.DATES.CUTOFF_RSVP_DATE,
+    'RSVP_CUTOFF_DISPLAY': selectedLanguage.DATES.CUTOFF_RSVP_DATE,
   });
 
   const navigate = useNavigate();
@@ -275,22 +275,22 @@ export default function Main() {
                 <div className="p-5 md:p-6" style={{ border: `1px solid ${C.GOLD_BORDERS}`, borderRadius: "2px" }}>
                   <div className="flex items-center gap-2 mb-4">
                     <span style={{ color: C.GOLD, fontSize: "1rem" }}>✦</span>
-                    <h3 className="text-sm tracking-wider" style={{ fontFamily: C.FONT_BLOCK(), color: C.DEEP_BLUE, fontSize: "1rem" }}>{selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_HEADING}</h3>
+                    <h3 className="text-sm tracking-wider" style={{ fontFamily: C.FONT_BLOCK(), color: C.DEEP_BLUE, fontSize: "1rem" }}>{selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_HEADING}</h3>
                   </div>
                   <p className="text-xs leading-loose mb-4" style={{ color: C.GREY, fontFamily: C.FONT_STANDARD(), fontSize: "1rem", lineHeight: 1.7}}>
-                    {selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS[0]} 
-                    <span className="font-semibold" style={{ color: C.DEEP_BLUE }}>{selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS[1]}</span>
-                    {selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS[2]} 
-                    <span className="font-semibold" style={{ color: C.DEEP_BLUE }}>{selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS[3]}</span>
-                    {selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS[4]}
+                    {selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS[0]} 
+                    <span className="font-semibold" style={{ color: C.DEEP_BLUE }}>{selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS[1]}</span>
+                    {selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS[2]} 
+                    <span className="font-semibold" style={{ color: C.DEEP_BLUE }}>{selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS[3]}</span>
+                    {selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS[4]}
                   </p>
              
                 
                   {/* Outer vertical layout container */}
                   <div className="space-y-3" style={{ fontFamily: C.FONT_STANDARD(), fontSize: "1rem" }}>
                     {[
-                      { label: `${selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS_DEPARTURE_HEADING}`, value: `${selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS_DEPARTURE_DETAILS}` },
-                      { label: `${selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS_RETURN_HEADING}`, value: `${selectedLanguage.MAIN.TEXT.ACCOMODATION_TRAVEL_DETAILS_RETURN_DETAILS}`   },
+                      { label: `${selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS_DEPARTURE_HEADING}`, value: `${selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS_DEPARTURE_DETAILS}` },
+                      { label: `${selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS_RETURN_HEADING}`, value: `${selectedLanguage.MAIN.TEXT.ACCOMMODATION_TRAVEL_DETAILS_RETURN_DETAILS}`   },
                     ].map(({ label, value }) => (
                       /* Uses Tailwind's arbitrary values grid to dynamically match the widest header */
                       <div key={label} className="grid grid-cols-[125px_1fr] gap-3 text-xs" style={{ fontSize: "1rem", lineHeight: 1.7 }}>
@@ -378,7 +378,7 @@ export default function Main() {
               <p className="text-sm mb-3" style={{ color: C.GREY, fontFamily: C.FONT_BLOCK(), fontSize: "1rem", lineHeight: 1.7 }}>
                 {selectedLanguage.MAIN.TEXT.STILL_HAVE_QUESTIONS}
               </p>
-              <p className="inline-flex items-center gap-2 text-xs tracking-[0.22em] uppercase pb-px border-b" style={{fontSize: "0.8rem", fontFamily: C.FONT_BLOCK(), color: C.DARK_GOLD, borderColor: C.GOLD }}>
+              <p className="inline-flex items-center gap-2 text-xs tracking-[0.22em] uppercase pb-px" style={{fontSize: "0.8rem", fontFamily: C.FONT_BLOCK(), color: C.DARK_GOLD, borderColor: C.GOLD }}>
                 {selectedLanguage.MAIN.TEXT.GET_IN_TOUCH}
               </p>
             </div>
