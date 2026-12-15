@@ -1,5 +1,5 @@
- import backgroundImg from "@/imports/InkImage.jpg";
- import { STANDARD_TRANSPARENT_WHITE } from "../Constants";
+import backgroundImg from "@/imports/InkImage.jpg";
+import { STANDARD_TRANSPARENT_WHITE } from "../Constants";
 
 export function BackgroundImage() {
   return (
@@ -8,7 +8,10 @@ export function BackgroundImage() {
         aria-hidden="true"
         style={{
           position: "fixed",
-          inset: 0,
+          top: 0,
+          left: 0,
+          width: "100%",
+          height: "100lvh",
           zIndex: 0,
           backgroundImage: `url(${backgroundImg})`,
           backgroundSize: "cover",
@@ -22,7 +25,10 @@ export function BackgroundImage() {
         aria-hidden="true"
         style={{
           position: "fixed",
-          inset: 0,
+          top: 0,
+          left: 0,
+          width: "100%",
+          height: "100lvh",
           zIndex: 0,
           background: STANDARD_TRANSPARENT_WHITE,
           pointerEvents: "none",

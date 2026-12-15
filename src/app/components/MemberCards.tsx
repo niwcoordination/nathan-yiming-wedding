@@ -60,8 +60,8 @@ export function MemberCard({
                     selectedLanguage.RSVP.FORM.BTN_ATTENDING    
                 ]} 
                 onClickFunction={() => onChange({ ...response, rsvp: true })} 
-                paddingHorizontal={"0"} 
-                paddingVertical={"3"} 
+                paddingHorizontal={"py-0"} 
+                paddingVertical={"px-3"} 
                 width={"100%"} 
                 outlineOnly={isAttending ? false : true} 
             />
@@ -74,8 +74,8 @@ export function MemberCard({
                     selectedLanguage.RSVP.FORM.BTN_DECLINE
                 ]} 
                 onClickFunction={() => onChange({ ...response, rsvp: false })} 
-                paddingHorizontal={"0"} 
-                paddingVertical={"3"} 
+                paddingHorizontal={"py-0"} 
+                paddingVertical={"px-3"} 
                 width={"100%"} 
                 outlineOnly={isDeclining ? false : true} 
             />

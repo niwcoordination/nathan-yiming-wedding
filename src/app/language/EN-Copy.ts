@@ -125,7 +125,7 @@ SCHEDULE: [
   INVITATION: {
     INVITATION_HEADER: ["We invite you to", "the wedding of"], //✅
     REPLY_BY: ["Please reply by"], //✅
-    SCAN_TO_RSVP: "Please click here or scan to RSVP on our wedding website.", //✅
+    SCAN_TO_RSVP: ["Please click here", " or scan to RSVP on our wedding website."], //✅
     CEREMONY_COMMENCEMENT: ["Ceremony to commence at 3:30pm"], //✅
     RECEPTION_TO_FOLLOW: "Reception to follow", //✅
     DETAILS_HEADER: "Details", //✅

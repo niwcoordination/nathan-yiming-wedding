@@ -11,7 +11,7 @@ export function GoldButton({ id, onClickFunction, button_text, paddingVertical, 
             type="button"
             onClick={onClickFunction}
             disabled={loading ? loading : false}
-            className={`text-xs tracking-[0.2em] flex-shrink-0 uppercase hover:opacity-80 px-${paddingHorizontal} py-${paddingVertical} ${className}`}
+            className={`text-xs tracking-[0.2em] flex-shrink-0 uppercase hover:opacity-80 ${paddingHorizontal} ${paddingVertical} ${className}`}
             style={{ 
                 fontSize: fontSize? fontSize : '',
                 fontFamily: C.FONT_BLOCK(), 
@@ -34,7 +34,7 @@ export function GreyButton({ id, onClickFunction, button_text, paddingVertical, 
             key={id}
             type="button"
             onClick={onClickFunction}
-            className={`text-xs tracking-[0.2em] flex-shrink-0 uppercase hover:opacity-80 px-${paddingHorizontal} py-${paddingVertical} ${className}`}
+            className={`text-xs tracking-[0.2em] flex-shrink-0 uppercase hover:opacity-80 ${paddingHorizontal} ${paddingVertical} ${className}`}
             style={{ 
                 fontSize: fontSize? fontSize : '',
                 fontFamily: C.FONT_BLOCK(), 

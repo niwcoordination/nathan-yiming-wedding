@@ -127,7 +127,7 @@ export const zh: Translation = {
   INVITATION: {
     INVITATION_HEADER: ["诚挚的邀请您", "参加我们的婚礼"],  //✅
     REPLY_BY: ["请在","之前回复"],  //✅
-    SCAN_TO_RSVP: "请扫描二维码，在我们的婚礼网站上回复出席情况",  //✅
+    SCAN_TO_RSVP: ["请点击这里，"," 或是扫描二维码在我们的婚礼网站上回复出席情况"],  //✅["Please click here", "or scan to RSVP on our wedding website."], //✅
     CEREMONY_COMMENCEMENT: ["仪式将于15:30开始"], //✅
     RECEPTION_TO_FOLLOW: "随后将举行晚宴",//Reception to follow ✅
     DETAILS_HEADER: "细节", //✅

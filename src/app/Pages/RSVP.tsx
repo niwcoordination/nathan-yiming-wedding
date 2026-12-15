@@ -186,7 +186,7 @@ export default function RSVP() {
                     <Field label={selectedLanguage.RSVP.SEARCH.LAST_NAME} value={lastName} onChange={setLastName} onEnter={handleSearch} />
                   </div>
                   {searchError && <ErrorMessage errorMsg={searchError} />}
-                  <GoldButton id={"FindInvitation"}  button_text={[selectedLanguage.RSVP.SEARCH.BTN]} onClickFunction={handleSearch} paddingHorizontal={"10"} paddingVertical={"4"} width={"100%"} />
+                  <GoldButton id={"FindInvitation"}  button_text={[selectedLanguage.RSVP.SEARCH.BTN]} onClickFunction={handleSearch} paddingHorizontal={"py-3.5"} paddingVertical={"px-4"} width={"100%"} />
                 </div>
 
                 <RSVPDeadline />
@@ -256,7 +256,7 @@ export default function RSVP() {
                 {!isPastCutoff && (
                   <div className="mt-5">
                     <GoldButton id={"Submit"}  button_text={isEditing ? [selectedLanguage.RSVP.FORM.BTN_SAVE] : [selectedLanguage.RSVP.FORM.BTN_CONFIRM]} 
-                      onClickFunction={handleSubmit} paddingHorizontal={"0"} paddingVertical={"3.5"} width={"100%"} loading={loading} />
+                      onClickFunction={handleSubmit} paddingHorizontal={"py-0"} paddingVertical={"px-3.5"} width={"100%"} loading={loading} />
                   </div>
                     
                 )}
@@ -314,7 +314,7 @@ export default function RSVP() {
                   </div>
                 ) : (
 
-                  <GoldButton id={"EditRSVP"}  button_text={[selectedLanguage.RSVP.CONFIRMATION.BTN_EDIT]} onClickFunction={() => setIsEditing(true)} paddingHorizontal={"0"} paddingVertical={"3.5"} width={"100%"} />
+                  <GoldButton id={"EditRSVP"}  button_text={[selectedLanguage.RSVP.CONFIRMATION.BTN_EDIT]} onClickFunction={() => setIsEditing(true)} paddingHorizontal={"py-0"} paddingVertical={"px-3.5"} width={"100%"} />
 
                 )}
 

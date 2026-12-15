@@ -74,8 +74,8 @@ export function NavBar(){
               <GoldButton 
                 id="RSVP" 
                 onClickFunction={() => navigate("/RSVP")} 
-                paddingHorizontal="5" 
-                paddingVertical="2"
+                paddingHorizontal="py-3" 
+                paddingVertical="px-6"
                 button_text={[selectedLanguage.NAV.RSVP]}>
               </GoldButton>
 
@@ -83,8 +83,8 @@ export function NavBar(){
                 id="ChangeLanguage" 
                 button_text={[getColouredEmojiString("🌐", C.DEEP_BLUE), selectedLanguage.NAV.SWITCH_LANGUAGE_SHORT]}
                 onClickFunction={() => navigate("/language")} 
-                paddingHorizontal="4" 
-                paddingVertical="2"
+                paddingHorizontal="py-3" 
+                paddingVertical="px-4"
                 outlineOnly={true}>
               </GoldButton>
             </div>
@@ -150,8 +150,8 @@ export function NavBar(){
           <GoldButton 
             id="RSVP" 
             onClickFunction={() => { setIsOpen(false); navigate("/RSVP"); }} 
-            paddingHorizontal="8" 
-            paddingVertical="3"
+            paddingHorizontal="py-2" 
+            paddingVertical="px-3"
             className="w-full"
             button_text={[selectedLanguage.NAV.RSVP]}>
           </GoldButton>
@@ -159,8 +159,8 @@ export function NavBar(){
             id="ChangeLanguage" 
             button_text={[getColouredEmojiString("🌐", C.DEEP_BLUE), " ", selectedLanguage.NAV.SWITCH_LANGUAGE]}
             onClickFunction={() => { setIsOpen(false); navigate("/language"); }} 
-            paddingHorizontal="8" 
-            paddingVertical="3"
+            paddingHorizontal="py-2" 
+            paddingVertical="px-3"
             outlineOnly={true}
             className="w-full !border-b-0 !border-x-0">
           </GoldButton>

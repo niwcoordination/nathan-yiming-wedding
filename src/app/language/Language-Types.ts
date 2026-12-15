@@ -89,7 +89,7 @@ export interface Translation {
   INVITATION: {
       INVITATION_HEADER: Array<String>;
       REPLY_BY: Array<String>,
-      SCAN_TO_RSVP: String,
+      SCAN_TO_RSVP: Array<String>,
       CEREMONY_COMMENCEMENT: Array<String>,
       RECEPTION_TO_FOLLOW: String,
       DETAILS_HEADER: String,

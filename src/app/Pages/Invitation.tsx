@@ -165,14 +165,20 @@ const Card4 = () => {
         </div>
         <div className="w-full flex flex-row items-center justify-end">
           <ParameterQRGenerator size={100} />
-          <div className="text-left leading-none px-2 mr-20">
+<div className="text-left leading-none px-2 mr-20">
+  <p
+    className="m-0 text-xs leading-tight"
+    style={{ fontFamily: C.FONT_BLOCK(), color: C.DEEP_BLUE }}
+  >
+    <span className="inline underline [&_*]:!inline [&_*]:!underline [&_*]:!text-[length:inherit] [&_*]:!leading-[inherit]">
+      <LinkComponent2 text={String(selectedLanguage.INVITATION.SCAN_TO_RSVP[0])} />
+    </span>{" "}
+    {selectedLanguage.INVITATION.SCAN_TO_RSVP[1]}
+  </p>
+</div>
 
-            <LinkComponent2 text={String(selectedLanguage.INVITATION.SCAN_TO_RSVP)} />
-           
-            {/* <a href={`${RSVPURL("qr")}`} className="m-0 pl-1" style={{ fontFamily: C.FONT_BLOCK(), color: C.DEEP_BLUE, fontSize: "0.7rem", fontWeight: 500, marginRight: "6.5rem", marginLeft: "0.5rem" }}>
-              {selectedLanguage.INVITATION.SCAN_TO_RSVP}
-            </a> */}
-          </div>
+
+
         </div>
       </div>
     </>
