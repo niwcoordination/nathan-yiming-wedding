@@ -63,7 +63,7 @@ SCHEDULE: [
       ACCOMMODATION_TRAVEL_DETAILS_RETURN_HEADING: "King Suite", //✅
       ACCOMMODATION_TRAVEL_DETAILS_RETURN_DETAILS: "$325 per night, sleeps 2 adults (Option for 2 single beds for extra $30)", //✅
       GIFTS_REGISTRY: "Gifts & Registry", //✅
-      GIFTS_REGISTRY_DECLINED: ["We’d love for you to treat yourself instead. ", "We have a strict no gifts or red packets policy. ", "Your presence, laughter, and shared joy is all it will take to make our day perfect."], //✅
+      GIFTS_REGISTRY_DECLINED: ["", "We have a strict no gifts or red packets policy. ", "Your presence, laughter, and shared joy is all it will take to make our day perfect."], //✅
       FREQUENTLY_ASKED_QUESTIONS: "Frequently Asked Questions", //✅
       STILL_HAVE_QUESTIONS: "Still have a question?", //✅
       GET_IN_TOUCH: "Please call or message us", //✅

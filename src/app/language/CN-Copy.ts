@@ -63,7 +63,7 @@ export const zh: Translation = {
       ACCOMMODATION_TRAVEL_DETAILS_RETURN_HEADING: "返程信息",//✅
       ACCOMMODATION_TRAVEL_DETAILS_RETURN_DETAILS: "晚上 22:10 从雅拉谷 Immerse 庄园出发，返回墨尔本小皇后街希尔顿酒店", //✅
       GIFTS_REGISTRY: "礼金与礼物", //✅
-      GIFTS_REGISTRY_DECLINED: ["我们更希望您能轻松前来，共享这份喜悦。", 
+      GIFTS_REGISTRY_DECLINED: ["", 
         "为了表达我们的心意，还请您不必准备礼物或红包。", //This will be colored and bold the main page 
         "对我们而言，您的出席、欢笑，以及与我们共同分享这份喜悦，就是让这一天变得完美的最好礼物。"], //✅
       FREQUENTLY_ASKED_QUESTIONS: "常见问题", //✅
