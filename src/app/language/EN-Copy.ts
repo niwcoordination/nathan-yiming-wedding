@@ -25,7 +25,7 @@ SCHEDULE: [
     { question: "When do I need to RSVP by?", answer: "Please RSVP no later than RSVP_CUTOFF_DISPLAY (two months before the wedding). This helps us finalise catering, seating, etc." }, //✅
     { question: "I have dietary requirements — what should I do?", answer: "Please note your dietary requirements when you RSVP. The venue can accommodate most needs with advance notice and we want every guest to feel well cared for!" }, //✅
     { question: "Can I bring a plus one?", answer: "Please note that only guests named on the invitation may attend. If you would like to bring a plus one, please reach out to either of us and we will do our best to get them added." }, //✅
-    { question: "What is the dress code?", answer: "Semi-Formal attire. This includes a suit (tie optional) or cocktail attire. It's winter here, so please dress warmly! Please avoid wearing white, ivory or red out of respect for the bride." }, //✅
+    { question: "What is the dress code?", answer: "Semi-Formal attire. This includes a suit (tie optional) or cocktail attire. It's winter here, so please dress warmly! Please avoid wearing white or ivory out of respect for the bride." }, //✅
     { question: "What if the weather is bad?", answer: "Our ceremony and reception are both planned indoors with heaters. The celebration will proceed beautifully regardless of weather." }, //✅
     { question: "What time should I arrive?", answer: "Guests are warmly invited to arrive from 2:30 PM. The ceremony begins promptly at 3:30 PM. We recommend arriving by 3:00 PM to settle in and find your seat." }, //✅
     { question: "Is there parking at the venue?", answer: "Immerse has on-site parking available. Please refer to the map for further guidance." }, //✅

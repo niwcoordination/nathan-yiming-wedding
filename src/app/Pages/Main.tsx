@@ -11,7 +11,7 @@ import { BackgroundImage } from "../components/Background";
 import { GoldDividerThin, GoldDividerWithText } from "../components/Divider";
 import { GoldButton } from "../components/Button";
 
-import greatWallImage from "@/imports/photos/GreatWall.jpg";
+import engagementPhoto from "@/imports/photos/EngagementPhoto.jpg";
 import immerseChappel from "@/imports/photos/ImmerseChappel.jpg";
 import immerseEntry from "@/imports/photos/ImmerseEntry.jpg";
 import venueMap from "@/imports/VenueMap.jpg";
@@ -215,7 +215,7 @@ export default function Main() {
                 {/* Top Image fills the remaining vertical space (1fr) */}
                 <div className="overflow-hidden rounded-sm bg-gray-100 w-full h-full">
                   <img 
-                    src={greatWallImage} 
+                    src={engagementPhoto} 
                     alt="Wedding couple sharing an intimate moment" 
                     className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105" 
                   />

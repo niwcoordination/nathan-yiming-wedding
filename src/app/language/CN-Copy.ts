@@ -25,7 +25,7 @@ export const zh: Translation = {
     { question: "我需要最晚什么时候回复是否出席？", answer: "请最晚于RSVP_CUTOFF_DISPLAY（婚礼前两个月）回复确认，这将帮助我们确定餐饮、座位及大巴等安排。" }, //✅
     { question: "我有特殊饮食需求——该怎么办？", answer: "请在回复是否出席时一并注明您的饮食需求（如提前告知，婚礼场地能满足大多数需求）。我们希望每位宾客都能被悉心照顾到！" }, //✅
     { question: "我可以携带一位同伴吗？", answer: "请注意，仅请柬上注明的宾客可以出席。如您希望携带一位同伴，请与我们任意一人联系，我们会尽力将其加入邀请名单。" }, //✅
-    { question: "着装要求是什么？", answer: "半正式着装，包括中式正装，西装（领带可选）或鸡尾酒会礼服。当地正值冬季，请注意保暖！为尊重新娘，请避免穿着白色、象牙色或红色服装。" }, //✅
+    { question: "着装要求是什么？", answer: "半正式着装，包括中式正装，西装（领带可选）或鸡尾酒会礼服。当地正值冬季，请注意保暖！为尊重新娘，请避免穿着白色或象牙色服装。" }, //✅
     { question: "如果天气不好怎么办？", answer: "我们的仪式和婚宴均安排在室内，并配有暖气。无论天气如何，庆典都将如期举行。" }, //✅
     { question: "我应该几点到达？", answer: "从中国远道而来的宾客请于13:45统一从酒店乘坐包车出发，预计于15:00前抵达庄园。如不乘坐包车，建议您于15:00前到达。" }, //✅
     { question: "场地有停车位吗？", answer: "Immerse 庄园内设有停车场，请参阅地图了解具体位置及指引。" }, //✅
@@ -127,7 +127,7 @@ export const zh: Translation = {
   INVITATION: {
     INVITATION_HEADER: ["诚挚的邀请您", "参加我们的婚礼"],  //✅
     REPLY_BY: ["请在","之前回复"],  //✅
-    SCAN_TO_RSVP: ["请点击这里，"," 或是扫描二维码在我们的婚礼网站上回复出席情况"],  //✅["Please click here", "or scan to RSVP on our wedding website."], //✅
+    SCAN_TO_RSVP: ["请点击这里"," 或是扫描二维码在我们的婚礼网站上回复出席情况"],  //✅["Please click here", "or scan to RSVP on our wedding website."], //✅
     CEREMONY_COMMENCEMENT: ["仪式将于15:30开始"], //✅
     RECEPTION_TO_FOLLOW: "随后将举行晚宴",//Reception to follow ✅
     DETAILS_HEADER: "细节", //✅

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 
 import * as C from "../Constants"
@@ -19,28 +19,26 @@ export function NavBar(){
   const [isMenuHovered, setIsMenuHovered] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
-  //Navigate to language page if no language is provided 
-  // useEffect(() => {
-  //   if (!hasStoredLanguage) {
-  //     const isOnLanguagePage = window.location.pathname.endsWith("/language");
-  //     if (!isOnLanguagePage) {
-  //        navigate({ pathname: "/language" });
-  //     }
-  //   }
-  // }, [hasStoredLanguage, navigate]);
-
   //Do not show header bar if no language is provided
   if (!hasStoredLanguage) {
     return null;
   }
 
   return (
-  <nav className="fixed top-0 inset-x-0 z-50" style={{
-     background: C.STANDARD_TRANSPARENT_WHITE, 
-     backdropFilter: "blur(14px)", 
-     WebkitBackdropFilter: "blur(14px)", 
-     boxShadow: `0 1px 0 ${C.GREY_BACKGROUND}`, 
-     paddingTop: "env(safe-area-inset-top)" }}>
+  <nav
+    className="fixed top-0 inset-x-0 z-50"
+    style={{
+      background: C.STANDARD_TRANSPARENT_WHITE,
+      backdropFilter: "blur(14px)",
+      WebkitBackdropFilter: "blur(14px)",
+      boxShadow: `0 1px 0 ${C.GREY_BACKGROUND}`,
+      paddingTop: "env(safe-area-inset-top)",
+      transform: "translate3d(0, 0, 0)",
+      WebkitTransform: "translate3d(0, 0, 0)",
+      willChange: "transform",
+    }}
+  >
+
 
      {/* Main Horizontal Bar Container */}
      <div className="px-6 sm:px-10">
